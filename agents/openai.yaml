@@ -1,0 +1,7 @@
+interface:
+  display_name: "XHS Standardize Flow"
+  short_description: "输入领域关键词，批量生成小红书选题、改写提示词和可编辑草稿"
+  default_prompt: "Use $xhs-standardize-flow to turn a domain and keywords into topic ideas, rewrite prompts, title options, and an editable Xiaohongshu draft."
+
+policy:
+  allow_implicit_invocation: true
